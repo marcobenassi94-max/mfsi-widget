@@ -1,31 +1,31 @@
 {
-  "score": 43.4,
-  "date": "Aggiornato il 15/12/2026",
-  "timestamp": "2026-12-15T15:56:08.521035+00:00",
+  "score": 39.5,
+  "date": "Aggiornato il 16/12/2026",
+  "timestamp": "2026-12-16T09:42:54.598965+00:00",
   "factors": {
-    "vix": 58.0,
-    "spread": 68.6,
-    "dxy": 14.3,
-    "gold": 33.9,
-    "mom": 22.0
+    "vix": 55.6,
+    "spread": 50.0,
+    "dxy": 12.3,
+    "gold": 32.9,
+    "mom": 22.9
   },
   "raw": {
-    "vix": 25.18,
+    "vix": 24.24,
     "spread_errori": [
-      "Stooq: ValueError: risposta non valida per 10ity.b: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofo'"
+      "Stooq: ValueError: risposta non valida per 10ity.b: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofo'",
+      "CNBC: ValueError: risposta non valida: '{\"FormattedQuoteResult\":{\"FormattedQuote\":[{\"symbol\":\"IT10Y-IT\",\"symbolType\":\"symbol\",\"cod'"
     ],
-    "spread_bp": 102.4,
-    "spread_fonte": "CNBC, ultima quotazione",
-    "spread_var_1m_bp": -1.4,
-    "dxy": 105.94,
-    "dxy_var_3m_pct": 5.71,
-    "oro_vs_borsa_4sett_pct": 2.68,
-    "borsa_dist_sma200_pct": -5.71,
-    "borsa_dist_sma50_pct": -7.02
+    "spread_bp_bce_mensile": 120.4,
+    "spread_fonte": "nessun dato aggiornato; ultima media BCE 2026-11",
+    "dxy": 106.24,
+    "dxy_var_3m_pct": 6.01,
+    "oro_vs_borsa_4sett_pct": 2.85,
+    "borsa_dist_sma200_pct": -5.29,
+    "borsa_dist_sma50_pct": -6.81
   },
   "status": {
     "vix": "ok",
-    "spread": "ok",
+    "spread": "dato non aggiornato, fattore neutro",
     "dxy": "ok",
     "gold": "ok",
     "mom": "ok"
