@@ -1,27 +1,27 @@
 {
-  "score": 56.0,
-  "date": "Aggiornato il 23/12/2026",
-  "timestamp": "2026-12-23T01:58:18.261170+00:00",
+  "score": 54.3,
+  "date": "Aggiornato il 24/12/2026",
+  "timestamp": "2026-12-24T02:16:50.474341+00:00",
   "factors": {
-    "vix": 69.6,
-    "spread": 69.5,
-    "dxy": 16.7,
-    "gold": 70.8,
-    "mom": 40.9
+    "vix": 68.5,
+    "spread": 65.3,
+    "dxy": 15.3,
+    "gold": 57.5,
+    "mom": 45.1
   },
   "raw": {
-    "vix": 17.35,
+    "vix": 15.68,
     "spread_errori": [
       "Stooq: ValueError: risposta non valida per 10ity.b: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofo'"
     ],
-    "spread_bp": 105.1,
+    "spread_bp": 107.8,
     "spread_fonte": "CNBC, ultima quotazione",
-    "spread_var_1m_bp": -6.5,
-    "dxy": 106.16,
-    "dxy_var_3m_pct": 4.81,
-    "oro_vs_borsa_4sett_pct": -2.17,
-    "borsa_dist_sma200_pct": -0.91,
-    "borsa_dist_sma50_pct": -1.37
+    "spread_var_1m_bp": 1.0,
+    "dxy": 106.2,
+    "dxy_var_3m_pct": 5.18,
+    "oro_vs_borsa_4sett_pct": -0.33,
+    "borsa_dist_sma200_pct": -0.13,
+    "borsa_dist_sma50_pct": -0.45
   },
   "status": {
     "vix": "ok",
